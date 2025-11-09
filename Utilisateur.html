@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion utilisateur</title>
+</head>
+
+<body>
+  <div id="option">
+    <button onclick="afficherFormulaire()">Créer un tableau</button>
+    <button onclick="afficherChoix()">Ouvrir un tableau</button>
+    <button onclick="afficherFormulaireListe()">+ Ajouter une liste</button>
+    <div id="formulaireTableau" style="display: none; margin-top: 10px;">
+      <input type="text" id="nomTableau" placeholder="Nom du tableau" class="champ">
+      <input type="text" id="description" placeholder="Description du tableau" class="champ">
+      <button onclick="creerTableau()">Valider</button>
+    </div>
+    <div id="formulaireModificationListe" style="display: none; margin-top: 10px;">
+      <h3>Modifier la liste</h3>
+      <input type="text" id="nomListeModification" placeholder="Nouveau nom de la liste" class="champ">
+      <button id="validerModificationListe">Valider la modification</button>
+    </div>
+    <div id="formulaireModificationCarte" style="display: none; margin-top: 10px;">
+      <h3>Modifier la carte</h3>
+      <input type="text" id="nomCarteModification" placeholder="Nouveau titre" class="champ">
+      <input type="text" id="descriptionCarteModification" placeholder="Nouvelle description" class="champ">
+      <input type="number" id="prioriteModification" placeholder="Nouvelle priorité" class="champ">
+      <input type="datetime-local" id="remiseModification" placeholder="Nouvelle date de remise" class="champ">
+      <label>
+        <input type="checkbox" id="isCompletedModification" class="champ"> Carte terminée
+      </label>
+      <button id="validerModificationCarte">Valider la modification</button>
+    </div>
+    <div id="formulaireModificationTableau" style="display: none; margin-top: 10px;">
+      <h3>Modifier le tableau</h3>
+      <input type="text" id="nomTableauModification" placeholder="Nouveau nom du tableau" class="champ">
+      <input type="text" id="descriptionModification" placeholder="Nouvelle description du tableau" class="champ">
+      <button id="validerModification">Valider la modification</button>
+    </div>
+    <div id="formulaireListe" style="display: none; margin-top: 10px;">
+      <input type="text" id="nomListe" placeholder="Nom de la liste" class="champ">
+      <button onclick="creerListe()">Valider</button>
+    </div>
+    <div id="formulaireCarte" style="display: none; margin-top: 10px;">
+      <input type="text" id="nomCarte" placeholder="saisissez un titre" class="champ">
+      <input type="text" id="descriptionCarte" placeholder="saisissez une description" class="champ">
+      <input type="number" id="priorite" placeholder="donnez une prioritée" class="champ">
+      <input type="datetime-local" id="remise" placeholder="Dates" class="champ">
+      <button onclick="creerCarte()">Valider</button>
+    </div>
+    <div id="choixTableaux" style="display: none; margin-top: 10px;">
+
+    </div>
+  </div>
+  <div id="tableau"></div>
+  <script src="Trello.js"></script>
+</body>
+
+</html>

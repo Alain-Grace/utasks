@@ -1,0 +1,148 @@
+body {
+    background-color: #1a1a1a;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0; 
+    padding: 20px;
+}
+
+#tableau {
+    border-radius: 5px;
+    background-color: #0079bf; 
+    color: white;
+    padding: 10px;
+    
+    display: flex; 
+    flex-direction: column;
+    min-height: 80vh; 
+}
+
+
+#listes-container {
+    display: flex; 
+    flex-direction:row; 
+    align-items: flex-start; 
+    gap: 10px; 
+    padding-top: 10px;
+    overflow-x: auto; 
+    height: 100%;
+}
+
+
+
+.listes {
+    background-color: #ebecf0; 
+    color: #172b4d; 
+    border-radius: 5px;
+    padding: 10px;
+    min-width: 270px; 
+    max-height: 90vh;
+    box-sizing: border-box; 
+
+    
+    display: flex;
+    flex-direction: column; 
+}
+
+
+.listes div:first-child + div { 
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+
+.cartes {
+    background-color: white; 
+    color: #172b4d;
+    border-radius: 3px;
+    padding: 8px;
+    margin-bottom: 8px; 
+    box-shadow: 0 1px 0 rgba(9, 30, 66, 0.25);
+    cursor: pointer;
+}
+
+.cartes:hover {
+    background-color: #f4f5f7;
+}
+
+
+.card-actions button {
+    margin-right: 5px;
+    font-size: 10px;
+    padding: 2px 5px;
+}
+
+
+button {
+    background-color: #5aac44;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+button:hover {
+    background-color: #4b853c;
+}
+
+.champ{
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    margin-right: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+@media (max-width: 1024px) {
+    
+    .listes {
+        min-width: 300px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    
+    body {
+        padding: 10px; 
+    }
+
+    #tableau {
+        padding: 10px;
+        min-height: 95vh;
+    }
+    
+    
+    .listes {
+        width: 100%; 
+        min-width: auto; 
+    }
+
+    
+    #listes-container {
+        
+        flex-direction: column; 
+        overflow-x: hidden; 
+        gap: 20px; 
+    }
+    
+    h1 {
+        font-size: 1.5em;
+    }
+    
+    button {
+        padding: 6px 10px;
+    }
+
+    .champ {
+        width: 100%;
+        box-sizing: border-box; 
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
